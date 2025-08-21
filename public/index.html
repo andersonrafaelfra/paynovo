@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vazadinhos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://cdn.utmify.com.br" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.utmify.com.br">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&display=swap"></noscript>
+  <style>body{margin:0;font-family:'Inter',sans-serif;background-color:#000000;color:#000;text-align:center;position:relative}.top-message{background-color:#000000;padding:15px;display:flex;align-items:center;justify-content:center;gap:15px}.top-message img{height:150px}.top-message span{color:#b82164;font-size:16px;font-weight:400;text-transform:uppercase}.progress-bar{background-color:#000000;height:10px;width:80%;margin:20px auto;border-radius:5px;position:relative;overflow:hidden}.progress-bar div{width:0%;height:100%;background-color:#b82164;border-radius:5px;transition:width 2s ease-in-out}.mute-popup{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);display:flex;justify-content:center;align-items:center;z-index:1000;flex-direction:column}.mute-popup button{padding:20px 40px;font-size:18px;font-weight:bold;color:#000000;background-color:#b82164;border:none;border-radius:10px;cursor:pointer;transition:transform .3s ease}.mute-popup button:hover{transform:scale(1.1)}.video-container{margin:20px auto;width:80%;max-width:700px}video{width:100%;border:2px solid #b82164;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,0.1)}.promotional-text{margin-top:20px;padding:15px;background-color:#000000;color:#555;font-size:18px;font-weight:500;line-height:1.8;text-align:center;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,0.1);max-width:700px;margin-left:auto;margin-right:auto}.promotional-text span{display:block;font-size:22px;color:#b82164;font-weight:bold;margin-top:10px}.buttons{margin-top:20px}.button{display:inline-block;text-decoration:none;font-size:16px;padding:12px 25px;margin:10px;border-radius:5px;font-weight:bold;color:#000000;background-color:#b82164;box-shadow:0 2px 5px rgba(0,0,0,0.1);transition:background-color .3s ease,transform .2s ease;animation:pulse 2s infinite}.button:hover{transform:scale(1.05)}.button.red{background-color:#b82164;animation:none}@keyframes pulse{0%,100%{transform:scale(1);background-color:#b82164}50%{transform:scale(1.05);background-color:#b82164}}</style>
+</head>
+<body>
+  <div class="mute-popup" id="mute-popup">
+    <button id="activate-sound">Clique para ativar o som</button>
+  </div>
+
+  <div class="top-message">
+    <img src="https://i.postimg.cc/CMqKnNcx/Whats-App-Image-2025-06-27-at-14-57-51-removebg-preview.png" loading="lazy" alt="Logo">
+    <span><strong style="color: #b82164;">Espere!</strong> <strong style="color: #b82164;">Não atualize</strong> ou saia desta página para não perder o <strong style="color: #b82164;">desconto.</strong></span>
+  </div>
+
+  <div class="progress-bar"><div></div></div>
+
+  <div class="video-container">
+    <video autoplay controls playsinline muted id="video" preload="none" loading="lazy">
+      <source src="https://conteudo.lat/wp-content/uploads/2025/06/IMG_0546-1.mp4" type="video/mp4">
+      Seu navegador não suporta o elemento de vídeo.
+    </video>
+  </div>
+
+  <div class="promotional-text">
+    Aproveite esta oportunidade para acessar nosso conteúdo premium e exclusivos.<br>
+    <strong style="color: #b82164;">MUITA PUTARIA NO SIGILO!</strong>
+  </div>
+
+  <div class="buttons">
+    <button class="button" id="verTudoBtn">Quero ver tudo!</button>
+    <div id="qrcode-container" style="display:none; margin-top: 20px;">
+      <h3 style="color:#fff;">Escaneia o QR Code abaixo pra liberar o conteúdo:</h3>
+      <img id="qrcode-img" src="" alt="QR Code PIX" width="300" style="margin-top:15px;border-radius:8px;border:2px solid #b82164;">
+    </div>
+  </div>
+
+  <footer style="background-color:#000000;padding:20px;margin-top:30px;text-align:center;font-size:14px;color:#555;">
+    <p>&copy; 2025 Vazadinhos. Todos os direitos reservados.</p>
+    <a href="../terms.html" style="color:#b82164;text-decoration:none;margin:0 10px;">Termos de Serviço</a>
+    <a href="../privacy.html" style="color:#b82164;text-decoration:none;margin:0 10px;">Política de Privacidade</a>
+    <a href="../support.html" style="color:#b82164;text-decoration:none;margin:0 10px;">Suporte</a>
+  </footer>
+
+  <!-- Facebook Pixel -->
+  <script defer>
+    !function(f,b,e,v,n,t,s){
+      if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;
+      n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+      t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)
+    }(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '840734554900033');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=840734554900033&ev=PageView&noscript=1"/></noscript>
+
+  <!-- Ativar som -->
+  <script defer>
+    window.addEventListener('DOMContentLoaded', () => {
+      const activateBtn = document.getElementById('activate-sound');
+      const mutePopup = document.getElementById('mute-popup');
+      const video = document.querySelector('video');
+      const progress = document.querySelector('.progress-bar div');
+      activateBtn.addEventListener('click', () => {
+        if (video) {
+          video.muted = false;
+          video.currentTime = 0;
+          video.play();
+          mutePopup.style.display = 'none';
+          progress.style.width = '100%';
+        }
+      });
+
+      document.addEventListener('contextmenu', e => e.preventDefault());
+      document.addEventListener('keydown', e => {
+        if (
+          (e.ctrlKey && ['u','s','S','U'].includes(e.key)) ||
+          e.key === 'F12' ||
+          (e.ctrlKey && e.shiftKey && ['I','i','J','j','C','c'].includes(e.key))
+        ) {
+          e.preventDefault();
+          alert('Curioso bloqueado 😎');
+        }
+      });
+    });
+  </script>
+
+  <!-- Anti-back button -->
+  <script defer>
+    (function() {
+      const link = 'https://conteudo.lat/espere';
+      let redirect = link + (link.indexOf('?') > 0 ? '&' : '?') + document.location.search.replace('?', '');
+      history.pushState({}, '', location.href);
+      history.pushState({}, '', location.href);
+      history.pushState({}, '', location.href);
+      window.addEventListener('popstate', () => {
+        setTimeout(() => { location.href = redirect; }, 1);
+      });
+    })();
+  </script>
+
+  <!-- QR Code via API HorsePay -->
+ <script defer>
+  document.getElementById("verTudoBtn").addEventListener("click", async () => {
+    try {
+      fbq('track', 'InitiateCheckout');
+      
+      const resposta = await fetch("/criar-pagamento", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({
+    amount: 1000,
+    name: "Cliente Anônimo",
+    email: "anon@sigilo.com",
+    document: "00000000000"
+  })
+});
+
+
+      const pagamento = await resposta.json();
+
+      if (!pagamento || !pagamento.qrCode) {
+        throw new Error("Pagamento inválido");
+      }
+
+      document.getElementById("qrcode-img").src = pagamento.qrCode;
+      document.getElementById("qrcode-container").style.display = "block";
+      document.getElementById("verTudoBtn").style.display = "none";
+
+    } catch (err) {
+      console.error(err);
+      alert("Erro ao gerar pagamento. Tente novamente.");
+    }
+  });
+</script>
+
+  <!-- UTMify -->
+  <script defer src="https://cdn.utmify.com.br/scripts/pixel/pixel.js"></script>
+  <script defer src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids></script>
+</body>
+</html>

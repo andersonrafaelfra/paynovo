@@ -1,0 +1,49 @@
+const express = require("express");
+const cors = require("cors");
+const axios = require("axios");
+require("dotenv").config();
+
+const app = express();
+app.use(cors());
+app.use(express.json());
+app.use(express.static("public")); // Serve o index.html
+
+app.post("/criar-pagamento", async (req, res) => {
+  try {
+    const tokenResponse = await axios.post("https://api.horsepay.io/oauth/token", {
+      client_id: process.env.HORSEPAY_CLIENT_ID,
+      client_secret: process.env.HORSEPAY_CLIENT_SECRET,
+      grant_type: "client_credentials"
+    });
+
+    const accessToken = tokenResponse.data.access_token;
+
+    const pagamento = await axios.post(
+      "https://api.horsepay.io/pix/create",
+      {
+        amount: 1000, // R$ 10,00
+        description: "Acesso Vazadinhos",
+        customer: {
+          name: "Cliente Sigiloso",
+          email: "anonimo@email.com",
+          document: "00000000000"
+        }
+      },
+      {
+        headers: {
+          Authorization: `Bearer ${accessToken}`
+        }
+      }
+    );
+
+    res.json(pagamento.data);
+  } catch (err) {
+    console.error("Erro ao gerar pagamento:", err.response?.data || err.message);
+    res.status(500).json({ error: "Erro ao gerar pagamento" });
+  }
+});
+
+const PORT = process.env.PORT || 10000;
+app.listen(PORT, () => {
+  console.log(`API rodando na porta ${PORT}`);
+});
